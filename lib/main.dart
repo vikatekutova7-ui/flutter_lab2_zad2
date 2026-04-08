@@ -11,27 +11,27 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         appBar: AppBar(
-          title: Text('Приветствие'),
+          title: Text('Моё фото'),
           backgroundColor: Colors.blue,
         ),
         body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text(
-                'Привет! Нас зовут Вика Текутова и Данил Плеско',
-                style: TextStyle(
-                  fontSize: 24,
-                  fontWeight: FontWeight.bold,
-                ),
+              Image.network(
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrRe4iZMvNIomG6NDf5cgUSUHZP4LG9UmXWw&s',
+                width: 200,
+                height: 200,
               ),
               SizedBox(height: 20),
               Text(
-                'Я студент группы ИС-231',
-                style: TextStyle(
-                  fontSize: 20,
-                  color: Colors.blueGrey,
-                ),
+                'Привет! Нас зовут Плеско Даня и Текутова Вика',
+                style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+              ),
+              SizedBox(height: 10),
+              Text(
+                'Мы студенты группы ИС-231',
+                style: TextStyle(fontSize: 20, color: Colors.blueGrey),
               ),
             ],
           ),
